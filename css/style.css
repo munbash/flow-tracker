@@ -1,3 +1,45 @@
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 0 18px 0;
+    background: #cabcd8;
+    box-shadow: 0 2px 8px rgba(120, 60, 180, 0.08);
+}
+
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(120,60,180,0.10);
+    padding: 4px;
+}
+
+header .try-mycycle {
+    font-size: 1.7rem;
+    font-family: 'Segoe UI', Cambria, serif;
+    font-weight: 600;
+    color: #e91e63;
+    letter-spacing: 1px;
+    margin-left: 16px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px 0;
+    }
+    header .try-mycycle {
+        margin-left: 0;
+    }
+}
 * {
   margin: 0;
   padding: 0;
